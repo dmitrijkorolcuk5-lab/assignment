@@ -1,0 +1,8 @@
+    {
+  "task": "journal-recovery",
+  "language": "Python",
+  "language_version": "3.12",
+  "topic": "storage, crash recovery, transactions, binary file format",
+  "hours_spent": 10,
+  "ai_tools_used": "none"
+}
